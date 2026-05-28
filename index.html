@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bernardo Braga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <nav id="navbar">
+    <a href="#" class="nav-logo">Bernardo Braga</a>
+    <ul class="nav-links">
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contact">Contato</a></li>
+    </ul>
+    <div class="nav-status">
+      <div class="status-dot"></div>
+      Disponível para projetos
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-bg-text">BB</div>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="hero-index">001 — Introdução</div>
+          <h1>Bernardo<br><em>Braga.</em></h1>
+          <div class="hero-descriptor">
+            <span>Desenvolvedor</span>
+            <span class="sep">/</span>
+            <span>Estatístico</span>
+            <span class="sep">/</span>
+            <span>Músico</span>
+          </div>
+        </div>
+        <div class="hero-right reveal">
+          <p class="hero-bio">
+            Construo coisas com código, extraio histórias de dados e crio sons que existem
+            entre o analógico e o digital. Baseado no Brasil,
+            disponível para o mundo.
+          </p>
+          <div class="cta-group">
+            <a href="#projetos" class="btn btn-fill">Ver projetos</a>
+            <a href="#contact" class="btn btn-outline">Falar comigo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projetos -->
+  <section id="projetos">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Projetos</div>
+        <div class="section-num">002</div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-num">01</div>
+          <div class="project-visual">
+            <div class="proj-visual-inner">
+              <div class="vis-stats">
+                <div class="vis-bar"></div>
+                <div class="vis-bar"></div>
+                <div class="vis-bar"></div>
+                <div class="vis-bar"></div>
+                <div class="vis-bar"></div>
+                <div class="vis-bar"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-title">Análise de dados</div>
+          <p class="project-desc">Visualização exploratória de datasets complexos. Transformando números brutos em insights que realmente dizem algo.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">R</span>
+            <span class="tag tag-accent">Em breve</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-num">02</div>
+          <div class="project-visual">
+            <div class="proj-visual-inner">
+              <div class="vis-music">
+                <div class="vis-wave"></div>
+                <div class="vis-wave"></div>
+                <div class="vis-wave"></div>
+                <div class="vis-wave"></div>
+                <div class="vis-wave"></div>
+                <div class="vis-wave"></div>
+                <div class="vis-wave"></div>
+                <div class="vis-wave"></div>
+                <div class="vis-wave"></div>
+                <div class="vis-wave"></div>
+                <div class="vis-wave"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-title">Produção musical</div>
+          <p class="project-desc">Composições e produções que misturam música eletrônica, instrumental e experimentos sonoros.</p>
+          <div class="project-tags">
+            <span class="tag">Ableton</span>
+            <span class="tag">Síntese</span>
+            <span class="tag tag-accent">Em breve</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-num">03</div>
+          <div class="project-visual">
+            <div class="proj-visual-inner">
+              <div class="vis-code"><span class="kw">const</span> <span class="fn">fetch</span> = <span class="kw">async</span> (url) => {
+  <span class="kw">const</span> res = <span class="kw">await</span> api.get(url)
+  <span class="kw">return</span> res.<span class="fn">json</span>()
+}
+
+<span class="fn">fetch</span>(<span style="color:#7aaa8a">'/data/stats'</span>)
+  .<span class="fn">then</span>(d => <span class="fn">render</span>(d))</div>
+            </div>
+          </div>
+          <div class="project-title">Aplicação web</div>
+          <p class="project-desc">Dashboard interativo para análise estatística. Interface limpa, dados em tempo real e gráficos responsivos.</p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag tag-accent">Em breve</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-num">04</div>
+          <div class="project-visual">
+            <div class="proj-visual-inner vis-scatter" style="position:relative; overflow:hidden;">
+              <div class="vis-dot" style="width:6px; height:6px; left:20%; top:30%; animation-delay:0s;"></div>
+              <div class="vis-dot" style="width:8px; height:8px; left:40%; top:55%; animation-delay:0.3s; background:var(--accent)"></div>
+              <div class="vis-dot" style="width:5px; height:5px; left:60%; top:25%; animation-delay:0.6s;"></div>
+              <div class="vis-dot" style="width:7px; height:7px; left:75%; top:65%; animation-delay:0.9s;"></div>
+              <div class="vis-dot" style="width:4px; height:4px; left:30%; top:70%; animation-delay:1.2s; background:var(--accent)"></div>
+              <div class="vis-dot" style="width:9px; height:9px; left:55%; top:45%; animation-delay:1.5s;"></div>
+              <div class="vis-dot" style="width:5px; height:5px; left:82%; top:35%; animation-delay:1.8s; background:var(--accent)"></div>
+              <div class="vis-dot" style="width:6px; height:6px; left:15%; top:50%; animation-delay:2.1s;"></div>
+            </div>
+          </div>
+          <div class="project-title">Modelagem estatística</div>
+          <p class="project-desc">Modelos preditivos e análise probabilística. Da regressão clássica a machine learning aplicado.</p>
+          <div class="project-tags">
+            <span class="tag">R</span>
+            <span class="tag">Python</span>
+            <span class="tag">ML</span>
+            <span class="tag tag-accent">Em breve</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Sobre</div>
+        <div class="section-num">003</div>
+      </div>
+      <div class="about-grid">
+        <div class="about-sticky reveal">
+          <div class="about-name">Bernardo<br><em>Braga</em></div>
+          <div class="about-location">Brasil</div>
+        </div>
+        <div class="about-content reveal">
+          <p>
+            Sou <strong>desenvolvedor, estatístico e músico</strong> — três áreas que parecem distantes
+            mas que, na minha cabeça, se encontram o tempo todo. O código me dá estrutura.
+            A estatística me ensina a enxergar padrões onde outros veem ruído.
+            A música me lembra que beleza também é importante.
+          </p>
+          <p>
+            Gosto de trabalhar em projetos que estão na <strong>interseção entre dados e experiência</strong> —
+            onde uma análise bem feita vira uma interface que faz sentido pra quem usa.
+            Me interesso por visualização de dados, aplicações web e qualquer coisa que misture
+            criatividade com rigor técnico.
+          </p>
+          <p>
+            Esse portfólio é o começo. Ainda estou construindo as coisas que vão aparecer aqui,
+            e pretendo que cada projeto conte uma história — não só mostre um resultado.
+          </p>
+          <div class="skills-section">
+            <div class="skills-title">Ferramentas & tecnologias</div>
+            <div class="skills-grid">
+              <div class="skill-item">Python</div>
+              <div class="skill-item">R</div>
+              <div class="skill-item">JavaScript</div>
+              <div class="skill-item">React</div>
+              <div class="skill-item">SQL</div>
+              <div class="skill-item">Git</div>
+              <div class="skill-item">Estatística</div>
+              <div class="skill-item">Machine Learning</div>
+              <div class="skill-item">Ableton</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Contato</div>
+        <div class="section-num">004</div>
+      </div>
+      <div class="contact-big reveal">
+        Tem um projeto<br>em <em>mente?</em>
+      </div>
+      <div class="contact-row reveal">
+        <div class="contact-left">
+          <p>
+            Me manda um email. Seja pra trabalhar juntos, trocar ideia
+            sobre dados, música ou código — ou só pra falar oi.
+          </p>
+          <a href="mailto:bmbraguinha@gmail.com" class="contact-email">
+            bmbraguinha@gmail.com
+          </a>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link">LinkedIn</a>
+          <a href="#" class="social-link">GitHub</a>
+          <a href="#" class="social-link">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <footer>
+      <p>© 2025 Bernardo Braga</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
